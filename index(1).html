@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCServer.lt</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0f1117;color:white;overflow-x:hidden;}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:#12141c;position:fixed;width:100%;top:0;z-index:1000;}
+.logo{font-size:24px;font-weight:800;}
+.logo span{color:#3cff8f;}
+nav a{margin-left:30px;text-decoration:none;color:#aaa;transition:0.3s;}
+nav a:hover{color:#3cff8f;}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url("https://images.unsplash.com/photo-1611078489935-0cb964de46d6?q=80&w=2070") center/cover;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;}
+.hero h1{font-size:60px;font-weight:800;}
+.hero h1 span{color:#3cff8f;}
+.hero p{margin-top:20px;font-size:18px;color:#ccc;}
+.btn{display:inline-block;margin-top:35px;padding:15px 40px;background:#3cff8f;color:black;border-radius:10px;text-decoration:none;font-weight:600;transition:0.3s;}
+.btn:hover{background:#2edb78;transform:scale(1.05);}
+.section{padding:120px 20px;text-align:center;}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin-top:50px;}
+.card{background:#1a1f2b;padding:50px 30px;border-radius:15px;width:280px;transition:0.3s;}
+.card:hover{transform:translateY(-10px);background:#202635;}
+.status-box{margin-top:30px;font-size:18px;}
+.online{color:#3cff8f;font-weight:600;}
+footer{background:#12141c;text-align:center;padding:40px;color:#777;}
+@media(max-width:768px){.hero h1{font-size:38px;}header{padding:20px;}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MC<span>SERVER</span>.LT</div>
+<nav>
+<a href="#about">Apie</a>
+<a href="#links">Nuorodos</a>
+<a href="#contact">Kontaktai</a>
+</nav>
+</header>
+<section class="hero">
+<div>
+<h1>Lietuviškas <span>Minecraft</span> Serveris</h1>
+<p>Modernus Prison / Survival projektas Lietuvoje</p>
+<div class="status-box">
+Serveris: <span class="online">ONLINE</span><br>
+IP: mcserver.lt<br>
+Versija: 1.21+
+</div>
+<a href="#" class="btn">Prisijunk dabar</a>
+</div>
+</section>
+<section class="section" id="links">
+<h2>Nuorodos</h2>
+<div class="cards">
+<div class="card"><h3>Parduotuvė</h3><p>Pirk rangus ir bonusus</p></div>
+<div class="card"><h3>Discord</h3><p>Prisijunk prie bendruomenės</p></div>
+<div class="card"><h3>Paslaugos</h3><p>Peržiūrėk serverio funkcijas</p></div>
+</div>
+</section>
+<footer>© 2026 MCServer.lt | Visos teisės saugomos</footer>
+</body>
+</html>
